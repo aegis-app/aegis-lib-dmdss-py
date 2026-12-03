@@ -98,4 +98,4 @@ __all__ = [
     "tsunami_kind_from_comment",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
