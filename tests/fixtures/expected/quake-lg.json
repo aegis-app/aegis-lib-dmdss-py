@@ -1,0 +1,82 @@
+{
+ "kind": "quake",
+ "key": "551:2026/11/19 06:41:00|@32.3,130.4",
+ "time": "2026/11/19 06:41:00",
+ "telegramId": "20261119064100",
+ "issueType": "DetailScale",
+ "issueCorrect": "発表",
+ "foreign": false,
+ "originTime": "2026/11/19 06:41:00",
+ "announcedTime": "2026/11/19 06:44:00",
+ "hypocenter": "熊本県天草・芦北地方",
+ "lat": 32.3,
+ "lon": 130.4,
+ "depthKm": 10,
+ "magnitude": 2.8,
+ "maxScale": 20,
+ "points": [
+  {
+   "pref": "熊本県",
+   "name": "球磨村渡",
+   "scale": 20,
+   "isArea": false
+  },
+  {
+   "pref": "熊本県",
+   "name": "熊本県天草・芦北",
+   "scale": 20,
+   "isArea": true
+  },
+  {
+   "pref": "熊本県",
+   "name": "水俣市陣内",
+   "scale": 10,
+   "isArea": false
+  },
+  {
+   "pref": "熊本県",
+   "name": "水俣市牧ノ内",
+   "scale": 10,
+   "isArea": false
+  }
+ ],
+ "topPoint": "球磨村渡",
+ "topPointIsArea": false,
+ "prefScales": [
+  {
+   "pref": "熊本県",
+   "scale": 20
+  }
+ ],
+ "tsunamiKind": "None",
+ "tsunamiText": null,
+ "lg": {
+  "maxLgInt": 3,
+  "category": 2,
+  "areas": [
+   {
+    "pref": "熊本県",
+    "name": "熊本県天草・芦北",
+    "maxLgInt": 3
+   }
+  ],
+  "stations": [
+   {
+    "name": "球磨村渡",
+    "lgInt": 3
+   },
+   {
+    "name": "水俣市牧ノ内",
+    "lgInt": 2
+   },
+   {
+    "name": "水俣市陣内",
+    "lgInt": 1
+   },
+   {
+    "name": "芦北町役場",
+    "lgInt": 2
+   }
+  ]
+ }
+}

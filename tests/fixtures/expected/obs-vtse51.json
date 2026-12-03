@@ -1,0 +1,32 @@
+{
+ "kind": "tsunami",
+ "key": "552:2026/11/19 07:30:00",
+ "time": "2026/11/19 07:30:00",
+ "grade": "Unknown",
+ "cancelled": false,
+ "areas": [],
+ "eventId": "20261119064100",
+ "observations": [
+  {
+   "station": "宮崎港",
+   "observedAt": "2026/11/19 07:12:00",
+   "height": 0.5,
+   "heightLabel": "0.5m",
+   "offshore": false
+  },
+  {
+   "station": "油津港",
+   "observedAt": "2026/11/19 07:18:00",
+   "height": null,
+   "heightLabel": "微弱",
+   "offshore": false
+  },
+  {
+   "station": "志布志港",
+   "observedAt": "2026/11/19 07:25:00",
+   "height": 0.3,
+   "heightLabel": "0.3m",
+   "offshore": false
+  }
+ ]
+}

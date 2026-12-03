@@ -1,0 +1,36 @@
+{
+ "kind": "quake",
+ "key": "551:2026/11/19 06:41:00|不明",
+ "time": "2026/11/19 06:41:00",
+ "telegramId": "20261119064100",
+ "issueType": "ScalePrompt",
+ "issueCorrect": "発表",
+ "foreign": false,
+ "originTime": "2026/11/19 06:41:00",
+ "announcedTime": "2026/11/19 06:42:00",
+ "hypocenter": "不明",
+ "lat": null,
+ "lon": null,
+ "depthKm": null,
+ "magnitude": null,
+ "maxScale": 20,
+ "points": [
+  {
+   "pref": "熊本県",
+   "name": "熊本県天草・芦北",
+   "scale": 20,
+   "isArea": true
+  }
+ ],
+ "topPoint": "熊本県天草・芦北",
+ "topPointIsArea": true,
+ "prefScales": [
+  {
+   "pref": "熊本県",
+   "scale": 20
+  }
+ ],
+ "tsunamiKind": "Unknown",
+ "tsunamiText": null,
+ "lg": null
+}

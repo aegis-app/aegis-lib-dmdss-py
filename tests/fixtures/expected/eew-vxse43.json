@@ -1,0 +1,53 @@
+{
+ "kind": "eew",
+ "key": "eew-id:20240101161020",
+ "baseKey": "eew-id:20240101161020",
+ "time": "2024/01/01 16:11:05",
+ "announcedTime": "2024/01/01 16:11:05",
+ "originTime": "2024/01/01 16:10:20",
+ "serial": 8,
+ "eventId": "20240101161020",
+ "hypocenter": "石川県能登地方",
+ "lat": 37.5,
+ "lon": 137.3,
+ "depthKm": 15,
+ "estMagnitude": 7.4,
+ "estScale": 70,
+ "isWarn": true,
+ "isFinal": false,
+ "cancel": false,
+ "isAssumption": false,
+ "prefs": [
+  "石川県",
+  "新潟県"
+ ],
+ "areaArrivals": [
+  {
+   "pref": "石川県",
+   "arrivalTime": "2024/01/01 16:10:50"
+  },
+  {
+   "pref": "新潟県",
+   "arrivalTime": "2024/01/01 16:11:40"
+  }
+ ],
+ "areaScales": [
+  {
+   "pref": "石川県",
+   "name": "石川県能登",
+   "scale": 70,
+   "scaleTo": 70,
+   "lgFrom": 3,
+   "lgTo": 4
+  },
+  {
+   "pref": "新潟県",
+   "name": "新潟県上越",
+   "scale": 50,
+   "scaleTo": 55,
+   "lgFrom": null,
+   "lgTo": null
+  }
+ ],
+ "lgForecast": null
+}

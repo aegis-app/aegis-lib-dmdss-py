@@ -1,0 +1,64 @@
+{
+ "kind": "eew",
+ "key": "eew-id:20261126085642",
+ "baseKey": "eew-id:20261126085642",
+ "time": "2026/11/26 08:57:19",
+ "announcedTime": "2026/11/26 08:57:19",
+ "originTime": "2026/11/26 08:56:40",
+ "serial": 4,
+ "eventId": "20261126085642",
+ "hypocenter": "熊本県天草・芦北地方",
+ "lat": 32.3,
+ "lon": 130.5,
+ "depthKm": 10,
+ "estMagnitude": 2.9,
+ "estScale": 30,
+ "isWarn": false,
+ "isFinal": false,
+ "cancel": false,
+ "isAssumption": false,
+ "prefs": [
+  "熊本県",
+  "鹿児島県"
+ ],
+ "areaArrivals": [
+  {
+   "pref": "熊本県",
+   "arrivalTime": "2026/11/26 08:57:10"
+  },
+  {
+   "pref": "鹿児島県",
+   "arrivalTime": "2026/11/26 08:58:10"
+  }
+ ],
+ "areaScales": [
+  {
+   "pref": "熊本県",
+   "name": "熊本県熊本地方",
+   "scale": 30,
+   "scaleTo": 30,
+   "lgFrom": null,
+   "lgTo": null
+  },
+  {
+   "pref": "熊本県",
+   "name": "熊本県天草・芦北地方",
+   "scale": 30,
+   "scaleTo": 40,
+   "lgFrom": 2,
+   "lgTo": 3
+  },
+  {
+   "pref": "鹿児島県",
+   "name": "鹿児島県薩摩地方",
+   "scale": 20,
+   "scaleTo": 30,
+   "lgFrom": null,
+   "lgTo": null
+  }
+ ],
+ "lgForecast": {
+  "from": 2,
+  "to": 3
+ }
+}

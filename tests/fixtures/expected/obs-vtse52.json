@@ -1,0 +1,18 @@
+{
+ "kind": "tsunami",
+ "key": "552:2026/11/19 07:35:00",
+ "time": "2026/11/19 07:35:00",
+ "grade": "Unknown",
+ "cancelled": false,
+ "areas": [],
+ "eventId": "20261119064100",
+ "observations": [
+  {
+   "station": "日向灘沖GPS波浪計",
+   "observedAt": "2026/11/19 07:05:00",
+   "height": 0.4,
+   "heightLabel": "0.4m",
+   "offshore": true
+  }
+ ]
+}
