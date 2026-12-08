@@ -3,7 +3,7 @@
 DMDSS (Project DM-D.S.S / dmdata.jp) 経路の取り込みライブラリの
 Python 版。Node 版 `aegis-lib-dmdss` の移植で、外部の開発者が
 自分のプログラムへ解析処理を組み込めるよう、両言語で同じ挙動を
-提供する (二言語方針は `../SPLIT-PLAN.md` 参照)。
+提供する (二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)。
 
 - 変換 (`convert`): DMDATA API v2 の WebSocket `data` メッセージ
   (gzip + base64 が基本形) をデコードし、気象庁防災情報XML電文を
