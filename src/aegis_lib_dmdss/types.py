@@ -6,12 +6,16 @@ Node 版 aegis-lib-dmdss の types.ts の移植。地震・EEW の形は
 EewDraft)。津波の形は本パッケージが最初の分離になるため、
 ここで正を持つ。
 
-📌 DMDSS 由来の下書きは、兄弟パッケージの下書きと2点だけ形が
-違うため、専用のサブクラスで表す:
+📌 DMDSS 由来の下書きは、兄弟パッケージの下書きと形が違う
+ため、専用のサブクラスで表す:
 - EEW: lgForecast を常にキーとして持つ (値が無い場合は None)。
   Wolfx 由来の下書きはキー自体を持たない
 - 地震: lg (長周期地震動の観測情報) を常にキーとして持つ
   (VXSE62 が無ければ None)。国外経路の下書きはキーを持たない
+- 地震: feltText はキー自体を持たない。国外経路の下書きは
+  常に持つ (BMKG の有感報告用で、Node 版の国外変換器は値が
+  無い場合も null で明示する) が、Node 版の DMDSS 変換器は
+  一切代入しない
 """
 
 from __future__ import annotations
@@ -88,13 +92,21 @@ class DmdssEewDraft(EewDraft):
 
 @dataclass
 class DmdssQuakeDraft(QuakeDraft):
-    """DMDSS 由来の地震下書き。lg を常にキーとして持つ。"""
+    """DMDSS 由来の地震下書き。lg を常にキーとして持つ。
+
+    feltText はキー自体を持たない。Node 版の DMDSS 変換器は
+    feltText を一切代入しない (国外経路の変換器だけが BMKG の
+    有感報告のために明示的に持つフィールドで、値が無い場合も
+    null で出すのは国外経路側の形)。基底クラス (国外経路の
+    QuakeDraft) の to_dict は常に出してしまうため、ここで落とす。
+    """
 
     # 📳 長周期地震動の観測情報 (VXSE62 由来)。無ければ None
     lg: QuakeLgInfo | None = None
 
     def to_dict(self) -> dict:
         d = super().to_dict()
+        d.pop("feltText", None)
         d["lg"] = self.lg.to_dict() if self.lg is not None else None
         return d
 
